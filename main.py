@@ -5,8 +5,8 @@ import urllib.parse
 from datetime import datetime, timezone, timedelta
 from playwright.sync_api import sync_playwright
 
-BOT_TOKEN = os.environ["9103421091:AAElKTGvQMjfG8aJadHeuWX9EAlq6t2caBk"]
-CHAT_ID = os.environ["1435523860"]
+BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 DAYS_AHEAD = 3
 NEW_COMP_HOURS = 48  # Alert for management comps posted in the last 48 hours
 
